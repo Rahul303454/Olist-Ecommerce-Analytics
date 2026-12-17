@@ -1,0 +1,73 @@
+# ==============================================================================
+# Olist E-Commerce Analytics — Root .gitignore
+# ==============================================================================
+
+# --- Python Virtual Environments & Bytecode ---
+.venv/
+venv/
+env/
+.virtualenv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Jupyter Notebook Checkpoints & Historical Step Snapshots ---
+.ipynb_checkpoints/
+notebooks/sales_analysis_step*.ipynb
+
+# --- SQLite Databases & Journal Files (exceed GitHub 100 MB limit / generated) ---
+ecommerce.db
+ecommerce.db.bak
+*.db-journal
+*.db-wal
+*.db-shm
+
+# --- Power BI Cache, Backups & Machine-Specific Settings ---
+*.abf
+**/.pbi/cache.abf
+**/.pbi/cache.abf.*
+**/.pbi/localSettings.json
+**/localSettings.json
+
+# --- Historical Backups & Backup Directories ---
+*.bak
+*.bak_*
+dashboard_backup_*/
+report_folder_backup_*/
+final_handoff_backup_*/
+cleanup_backup_*/
+
+# --- Temporary Files & Caches ---
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+.cache/
+.pytest_cache/
+
+# --- Environment Variables & Secret Files ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
+credentials.*
+
+# --- IDE & OS Metadata / Temporary Files ---
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+*.lnk
+
